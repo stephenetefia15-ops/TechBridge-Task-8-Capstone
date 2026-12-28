@@ -11,7 +11,7 @@ Data cleaning, analysis and dashboard using Excel and PostgreSQL.
 
 - [Excel report](Stephen%20Etefia_Task_8_Final_Capstone_Report.xlsx?raw=true)
 - [Word report](Stephen%20Etefia_Task_8_Final_Capstone_Report.docx?raw=true)
-- [SQL queries](techbridge_task8.sql?raw=true)
+
 
 ## Download with Git
 
